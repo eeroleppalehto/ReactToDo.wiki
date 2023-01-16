@@ -3,3 +3,8 @@ Welcome to the ReactToDo wiki!
 [Json Web Token](https://jwt.io/)
 
 [JWT Tutorial](https://dev.to/tienbku/authentication-authorization-with-react-js-example-18e)
+
+### Select links:
+
+[1.](https://www.pluralsight.com/guides/how-to-get-selected-value-from-a-mapped-select-input-in-react)
+[2.](https://askavy.com/react-select-get-selected-value-2286/)
