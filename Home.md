@@ -13,3 +13,11 @@ Welcome to the ReactToDo wiki!
 [2.](https://askavy.com/react-select-get-selected-value-2286/)
 
 [3.](https://reactjs.org/docs/forms.html#the-select-tag)
+
+
+### Sorting dates
+```JavaScript
+ function byDate(a, b) {
+  return new Date(a.date).valueOf() - new Date(b.date).valueOf();
+}
+```
