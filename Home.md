@@ -1,3 +1,4 @@
+## Single page ToDo application
 This 3-layer website is built with React on front-end, express on the back-end and data being stored in MongoDB.
 
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/111079111/218278521-816f0383-9b19-4a5d-a508-907a3c9053fa.png)
