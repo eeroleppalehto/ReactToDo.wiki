@@ -12,7 +12,10 @@ Besides the aforementioned libraries, other libraries were used to help handle v
 |dotenv|Loads environment variables from a .env file|[Link](https://github.com/motdotla/dotenv#readme)|
 |mongoose|Object document mapper|[Link](https://mongoosejs.com/)|
 |morgan|HTTP request logger middleware|[Link](https://github.com/expressjs/morgan#readme)|
-|jest|Testing framework|[](https://jestjs.io/)|
+|jest|Testing framework|[Link](https://jestjs.io/)|
 
-Sources for this project:
+###  Sources for this project:
+
+* MDN Web Docs: [Link](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started)
+* Fullstackopen: [Link](https://fullstackopen.com/)
 
