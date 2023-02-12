@@ -7,7 +7,7 @@ Besides the aforementioned libraries, other libraries were used to help handle v
 
 |Library|Description|Link|
 |---|---|---|
-|Axios|Handles communication between client and the web server|[Link](https://axios-http.com/docs/intro)|
+|Axios|Handles XMLHttpRequests from the browser|[Link](https://axios-http.com/docs/intro)|
 |Cors|...|...|
 |dotenv|...|...|
 |mongoose|...|...|
