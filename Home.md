@@ -11,8 +11,8 @@ Besides the aforementioned libraries, other libraries were used to help handle v
 |Cors|Enables cors in Express|[Link](https://github.com/expressjs/cors#readme)|
 |dotenv|Loads environment variables from a .env file|[Link](https://github.com/motdotla/dotenv#readme)|
 |mongoose|Object document mapper|[Link](https://mongoosejs.com/)|
-|morgan|...|...|
-|jest|...|...|
+|morgan|HTTP request logger middleware|[Link](https://github.com/expressjs/morgan#readme)|
+|jest|Testing framework|[Link](https://jestjs.io/)|
 
 Sources for this project:
 
