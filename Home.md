@@ -12,7 +12,7 @@ Besides the aforementioned libraries, other libraries were used to help handle v
 |dotenv|Loads environment variables from a .env file|[Link](https://github.com/motdotla/dotenv#readme)|
 |mongoose|Object document mapper|[Link](https://mongoosejs.com/)|
 |morgan|HTTP request logger middleware|[Link](https://github.com/expressjs/morgan#readme)|
-|jest|Testing framework|[Link](https://jestjs.io/)|
+|jest|Testing framework|[](https://jestjs.io/)|
 
 Sources for this project:
 
